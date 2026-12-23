@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+data/health_index.csv
+data/dga_faults.csv
